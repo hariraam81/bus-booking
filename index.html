@@ -1,225 +1,87 @@
+
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Bus Booking Website</title>
-
-  <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      font-family: Arial, sans-serif;
-    }
-
-    body{
-      background:#f4f7fb;
-      color:#333;
-    }
-
-    header{
-      background:#0d6efd;
-      color:white;
-      padding:20px;
-      text-align:center;
-    }
-
-    nav{
-      display:flex;
-      justify-content:center;
-      gap:30px;
-      margin-top:10px;
-    }
-
-    nav a{
-      color:white;
-      text-decoration:none;
-      font-weight:bold;
-    }
-
-    .hero{
-      background:url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=1200') center/cover;
-      height:350px;
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      position:relative;
-    }
-
-    .hero::after{
-      content:'';
-      position:absolute;
-      width:100%;
-      height:100%;
-      background:rgba(0,0,0,0.5);
-    }
-
-    .booking-box{
-      position:relative;
-      z-index:2;
-      background:white;
-      padding:30px;
-      border-radius:10px;
-      width:90%;
-      max-width:900px;
-      box-shadow:0 5px 15px rgba(0,0,0,0.2);
-    }
-
-    .booking-box h2{
-      margin-bottom:20px;
-      text-align:center;
-      color:#0d6efd;
-    }
-
-    .form-group{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
-      gap:15px;
-    }
-
-    input, select{
-      padding:12px;
-      border:1px solid #ccc;
-      border-radius:5px;
-      width:100%;
-    }
-
-    .btn{
-      background:#0d6efd;
-      color:white;
-      border:none;
-      padding:12px;
-      width:100%;
-      border-radius:5px;
-      cursor:pointer;
-      font-size:16px;
-      margin-top:15px;
-    }
-
-    .btn:hover{
-      background:#0b5ed7;
-    }
-
-    .section{
-      padding:50px 20px;
-      text-align:center;
-    }
-
-    .bus-container{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:20px;
-      margin-top:30px;
-    }
-
-    .bus-card{
-      background:white;
-      padding:20px;
-      border-radius:10px;
-      box-shadow:0 3px 10px rgba(0,0,0,0.1);
-    }
-
-    .bus-card h3{
-      color:#0d6efd;
-      margin-bottom:10px;
-    }
-
-    footer{
-      background:#222;
-      color:white;
-      text-align:center;
-      padding:15px;
-      margin-top:40px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TeluguFlix Tickets</title>
+<style>
+body{margin:0;font-family:Segoe UI,Tahoma,sans-serif;background:#141414;color:white}
+header{background:#c62828;padding:15px 30px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:30px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:20px}
+.hero{height:420px;background:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero h1{font-size:52px;margin:0}
+.hero p{font-size:20px}
+.container{width:92%;margin:auto;padding:30px 0}
+.movies{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.card{background:#1f1f1f;border-radius:12px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.5)}
+.card img{width:100%;height:380px;object-fit:cover}
+.content{padding:15px}
+.rating{color:gold}
+button{width:100%;padding:12px;background:#e53935;color:#fff;border:none;border-radius:6px;font-size:16px;cursor:pointer}
+footer{text-align:center;padding:20px;background:#000;margin-top:30px}
+</style>
 </head>
-
 <body>
 
-  <header>
-    <h1>FastBus Booking</h1>
+<header>
+<div class="logo">🎬 TeluguFlix</div>
+<nav>
+<a href="#">Movies</a>
+<a href="#">Theatres</a>
+<a href="#">Events</a>
+<a href="#">Login</a>
+</nav>
+</header>
 
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Buses</a>
-      <a href="#">Offers</a>
-      <a href="#">Contact</a>
-    </nav>
-  </header>
+<section class="hero">
+<h1>Book Telugu Movie Tickets Online</h1>
+<p>Latest Telugu blockbusters, premium theatres, instant booking.</p>
+</section>
 
-  <section class="hero">
+<div class="container">
+<h2>Trending Telugu Movies</h2>
 
-    <div class="booking-box">
+<div class="movies">
 
-      <h2>Book Your Bus Ticket</h2>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?q=80&w=900&auto=format&fit=crop" alt="Movie">
+<div class="content">
+<h3>OG</h3>
+<p>Action • Thriller • Telugu</p>
+<p class="rating">⭐ 9.1/10</p>
+<button>Book Tickets</button>
+</div>
+</div>
 
-      <div class="form-group">
-        <input type="text" placeholder="From">
-        <input type="text" placeholder="To">
-        <input type="date">
-        <select>
-          <option>Passengers</option>
-          <option>1 Passenger</option>
-          <option>2 Passengers</option>
-          <option>3 Passengers</option>
-          <option>4 Passengers</option>
-        </select>
-      </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?q=80&w=900&auto=format&fit=crop" alt="Movie">
+<div class="content">
+<h3>Kingdom</h3>
+<p>Action • Drama • Telugu</p>
+<p class="rating">⭐ 8.8/10</p>
+<button>Book Tickets</button>
+</div>
+</div>
 
-      <button class="btn">Search Buses</button>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?q=80&w=900&auto=format&fit=crop" alt="Movie">
+<div class="content">
+<h3>HIT: The Third Case</h3>
+<p>Crime • Investigation • Telugu</p>
+<p class="rating">⭐ 8.9/10</p>
+<button>Book Tickets</button>
+</div>
+</div>
 
-    </div>
+</div>
+</div>
 
-  </section>
-
-  <section class="section">
-
-    <h2>Popular Bus Services</h2>
-
-    <div class="bus-container">
-
-      <div class="bus-card">
-        <h3>Hyderabad → Vijayawada</h3>
-        <p>AC Sleeper Bus</p>
-        <p>Starting from ₹799</p>
-        <button class="btn">Book Now</button>
-      </div>
-
-      <div class="bus-card">
-        <h3>Bangalore → Chennai</h3>
-        <p>Luxury Volvo</p>
-        <p>Starting from ₹999</p>
-        <button class="btn">Book Now</button>
-      </div>
-
-      <div class="bus-card">
-        <h3>Vizag → Tirupati</h3>
-        <p>Non-AC Seater</p>
-        <p>Starting from ₹699</p>
-        <button class="btn">Book Now</button>
-      </div>
-
-    </div>
-
-  </section>
-
-  <section class="section" style="background:#e9f2ff;">
-
-    <h2>Why Choose Us?</h2>
-
-    <br>
-
-    <p>✔ Easy Online Booking</p>
-    <p>✔ Secure Payments</p>
-    <p>✔ 24/7 Customer Support</p>
-    <p>✔ Best Price Guarantee</p>
-
-  </section>
-
-  <footer>
-    <p>© 2026 FastBus Booking. All Rights Reserved.</p>
-  </footer>
+<footer>
+© 2026 TeluguFlix Tickets • Fast & Secure Booking
+</footer>
 
 </body>
 </html>
